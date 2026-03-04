@@ -1,0 +1,756 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <title>About Us | A-1 Uniforms</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+            background-color: #f5f5f5;
+            color: #333;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1100px;
+            margin: auto;
+            padding: 40px 0;
+        }
+
+        h1, h2 {
+            color: #1a1a1a;
+        }
+
+        .intro {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .section {
+            display: flex;
+            align-items: center;
+            margin-bottom: 50px;
+            background: #fff;
+            padding: 20px;
+            border-radius: 8px;
+        }
+
+        .section img {
+            width: 45%;
+            border-radius: 8px;
+            margin-right: 30px;
+        }
+
+        .section:nth-child(even) {
+            flex-direction: row-reverse;
+        }
+
+        .section:nth-child(even) img {
+            margin-right: 0;
+            margin-left: 30px;
+        }
+
+       footer {
+    background: #488fb0;
+    margin-top: 50px;
+    padding-top: 40px;
+    color: #fff;
+}
+
+footer .container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.footer-content {
+    max-width: 300px;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+footer h3 {
+    margin-bottom: 15px;
+}
+
+.footer-content p {
+    padding: 5px 0;
+}
+
+.list {
+    list-style: none;
+}
+
+.list li {
+    padding: 7px 0;
+}
+
+.list a {
+    text-decoration: none;
+    color: #edd5d5;
+}
+
+.list a:hover {
+    color: #f18930;
+}
+
+.social-icons {
+    list-style: none;
+    padding: 0;
+}
+
+.social-icons li {
+    display: inline-block;
+    margin: 0 5px;
+}
+
+.social-icons i {
+    font-size: 24px;
+    color: #fff;
+}
+
+.social-icons i:hover {
+    color: #f18930;
+}
+
+.bottom-bar {
+    background: #d1c9c4;
+    text-align: center;
+    padding: 10px 0;
+    margin-top: 20px;
+}
+
+.bottom-bar p {
+    font-size: 14px;
+}
+
+/* ===== TOP INFO BAR ===== */
+    .top-bar {
+      font-size: 14px;
+      text-align: center;
+      padding: 6px 10px;
+      background: #ffffff;
+      border-bottom: 1px solid #eee;
+    }
+
+    /* ===== NAVBAR ===== */
+    .nav-main {
+      background: #000000;
+      border-bottom: 1px solid #000000;
+      padding: 10px 0;
+    }
+
+    .nav-wrapper {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      position: relative;
+    }
+
+    /* Burger */
+    .burger-btn {
+      font-size: 24px;
+      background: none;
+      border: none;
+      color: white ;
+    }
+
+    /* Center logo */
+    .nav-logo {
+      position: absolute;
+      left: 50%;
+      transform: translateX(-50%);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-weight: 700;
+      font-size: 20px;
+      color: #feffff;
+      text-decoration: none;
+    }
+
+    .nav-logo img {
+      height: 35px;
+    }
+
+    /* Right icons */
+    .nav-icons {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      font-size: 18px;
+      color: #d4d8de;
+    }
+
+    .nav-icons .phone {
+      font-size: 14px;
+      font-weight: 500;
+    }
+
+    .nav-icons i {
+      cursor: pointer;
+    }
+
+    /* Offcanvas links */
+    .offcanvas-body a {
+      display: block;
+      padding: 10px 0;
+      text-decoration: none;
+      color: #ffffff;
+      font-weight: 500;
+    }
+
+    .offcanvas-body a:hover {
+      color: #e02525;
+    }
+    .school-btn{
+  background: none;
+  border: none;
+  width: 100%;
+  text-align: left;
+  font-weight: 600;
+  padding: 10px 0;
+  color: rgb(0, 0, 0);
+}
+
+.school-btn i{
+  float: right;
+  color: rgb(0, 0, 0);
+}
+
+.school-menu a{
+  padding-left: 20px;
+  font-size: 14px;
+  color: rgb(5, 2, 2);
+}
+
+/* Offcanvas links */
+    .offcanvas-body a {
+      display: block;
+      padding: 10px 0;
+      text-decoration: none;
+      color: #ffffff;
+      font-weight: 500;
+    }
+
+    .offcanvas-body a:hover {
+      color: #091f3d;
+    }
+    .product-btn{
+  background: none;
+  border: none;
+  width: 100%;
+  text-align: left;
+  font-weight: 600;
+  padding: 10px 0;
+}
+
+.product-btn i{
+  float: right;
+}
+
+.product-menu a{
+  padding-left: 20px;
+  font-size: 14px;
+}
+
+/* Offcanvas links */
+    .offcanvas-body a {
+      display: block;
+      padding: 10px 0;
+      text-decoration: none;
+      color: #000000;
+      font-weight: 500;
+    }
+
+    .offcanvas-body a:hover {
+      color: #070c11;
+    }
+    .accessories-btn{
+  background: none;
+  border: none;
+  width: 100%;
+  text-align: left;
+  font-weight: 600;
+  padding: 10px 0;
+}
+
+.accessories-btn i{
+  float: right;
+}
+
+.accessories-menu a{
+  padding-left: 20px;
+  font-size: 14px;
+  color: rgb(0, 0, 0);
+}
+ 
+.collapse a{
+  color: rgb(7, 3, 3);
+}
+
+
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 768px) {
+    .contact-box {
+        flex-direction: column;
+    }
+
+    footer .container {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+.hero {
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1521791055366-0d553872125f');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 120px 0;
+        }
+        .section-padding {
+            padding: 80px 0;
+        }
+        .icon-box {
+            font-size: 40px;
+            color: #0d6efd;
+        }
+        .products {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 25px;
+  padding: 40px;
+}
+
+.product-card {
+  background: #fff;
+  border-radius: 6px;
+  padding: 15px;
+  text-align: center;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  transition: 0.3s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+}
+
+.product-card img {
+  width: 100%;
+  height: 230px;
+  object-fit: contain;
+  background: #f1f1f1;
+  padding: 10px;
+}
+
+.product-card h3 {
+  font-size: 16px;
+  margin: 10px 0 5px;
+}
+
+.product-card p {
+  color: #777;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.btn {
+  display: inline-block;
+  background: #d9534f;
+  color: #fff;
+  padding: 8px 18px;
+  border-radius: 20px;
+  text-decoration: none;
+  font-size: 13px;
+}
+
+.btn:hover {
+  background: #b52b27;
+}
+    </style>
+</head>
+<body>
+
+<!-- navbar -->
+
+<!-- TOP INFO BAR -->
+<div class="top-bar">
+  All orders are subject to applicable sales tax, which will be calculated at checkout.
+</div>
+
+<!-- NAVBAR -->
+<nav class="nav-main">
+  <div class="container-fluid nav-wrapper">
+
+    <!-- LEFT: BURGER -->
+    <button class="burger-btn"
+      data-bs-toggle="offcanvas"
+      data-bs-target="#menuCanvas">
+      ☰ 
+    </button>
+
+    <!-- CENTER: LOGO -->
+    <a href="./Index.html" class="nav-logo">
+      <img src="./images/logo.png" alt="">
+      A-1 UNIFORMS
+    </a>
+
+  <div class="nav-icons">
+  <i class="bi bi-search" id="searchBtn" style="cursor:pointer;"></i>
+  <!-- SEARCH OVERLAY -->
+<div class="search-overlay" id="searchOverlay">
+  <div class="search-box">
+    <input type="text" placeholder="Search products...">
+    <button id="closeSearch">&times;</button>
+  </div>
+</div>
+  <i class="bi bi-telephone"></i>
+  <span class="phone">03111666123</span>
+  <i class="bi bi-person"></i>
+  <i class="bi bi-bag"
+   data-bs-toggle="offcanvas"
+   data-bs-target="#cartCanvas"
+   style="cursor:pointer;"></i>
+   <!-- RIGHT SIDE CART OFFCANVAS -->
+<div class="offcanvas offcanvas-end" tabindex="-1" id="cartCanvas">
+  <div class="offcanvas-header">
+    <h5 class="offcanvas-title">Your Cart</h5>
+    <button type="button" class="btn-close" data-bs-dismiss="offcanvas"></button>
+  </div>
+
+  <div class="offcanvas-body">
+
+
+
+    <div id="cartItems"></div>
+
+<hr>
+
+<div class="d-flex justify-content-between">
+  <strong>Total:</strong>
+  <strong>Rs. <span id="cartTotal">0</span></strong>
+</div>
+
+<button class="btn btn-dark w-100 mt-3">
+  <a href="./checkout.html">CheckOut</a>
+</button>
+    
+  </div>
+</div>
+
+</div>
+
+  </div>
+</nav>
+
+<!-- OFFCANVAS MENU -->
+<div class="offcanvas offcanvas-start" tabindex="-1" id="menuCanvas">
+  <div class="offcanvas-header">
+    <h5 class="offcanvas-title">Menu</h5>
+    <button type="button" class="btn-close" data-bs-dismiss="offcanvas" style="color: white;"></button>
+  </div>
+  <div class="offcanvas-body">
+    <a href="./Index.html">Home</a> 
+  <div class="school-menu">
+  <button class="school-btn" data-bs-toggle="collapse" data-bs-target="#schoolList">
+    Schools <i class="bi bi-chevron-down"></i>
+  </button>
+
+  <div class="collapse" id="schoolList">
+    <a href="asterschool.html">Aster School</a>
+    <a href="delsoltheschool.html">Delsol The School</a>
+    <a href="cedarcollege.html">Cedar College</a>
+    <a href="alphacore.html">Alpha Core</a>
+  </div>
+</div>
+
+    <div class="product-menu">
+  <button class="product-btn" data-bs-toggle="collapse" data-bs-target="#productList">
+    Products <i class="bi bi-chevron-down"></i>
+  </button>
+
+  <div class="collapse" id="productList">
+    <a href="./boys.html">Boys</a>
+    <a href="./girls.html">Girls</a>
+    
+  </div>
+</div>
+    
+    <div class="accessories-menu">
+  <button class="accessories-btn" data-bs-toggle="collapse" data-bs-target="#accessoriesList">
+    Accessories <i class="bi bi-chevron-down"></i>
+  </button>
+
+  <div class="collapse" id="accessoriesList">
+    <a href="./shirts.html">Shirts</a>
+    <a href="./skirts.html">Skirts</a>
+    <a href="./frocks.html">Frocks</a>
+    <a href="./p-t t-shirts.html">P.T T-Shirts</a>
+    <a href="./p-t shorts.html">P.T Shorts</a>
+    <a href="./p-t trackpants.html">P.T Track Pants</a>
+    <a href="./belts.html">Belts</a>
+    <a href="./ties.html">Ties</a>
+    <a href="./logos.html">Logos</a>
+    <a href="./socks.html">Socks</a>
+  </div>
+</div>
+    <a href="./aboutus.html">About Us</a>
+    <a href="./contact.html">Contact</a>
+  </div>
+</div>
+                <!-- NAVBAR ENDS -->
+
+<!-- Hero Section -->
+<section class="hero text-center">
+    <div class="container">
+        <h1 class="display-4 fw-bold">About A1 Uniforms</h1>
+        <p class="lead">Quality. Comfort. Professional Excellence.</p>
+    </div>
+</section>
+
+<!-- Company Story -->
+<section class="section-padding">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-md-6">
+                <h2 class="fw-bold mb-4">Our Story</h2>
+                <p>
+                    A1 Uniforms was founded with a vision to provide high-quality, durable, and stylish uniforms 
+                    for schools, healthcare professionals, corporate teams, and industrial workers. 
+                    With years of experience in the textile industry, we pride ourselves on delivering 
+                    products that combine comfort, professionalism, and affordability.
+                </p>
+                <p>
+                    Our commitment to excellence and customer satisfaction has made us a trusted 
+                    partner for organizations across the region.
+                </p>
+            </div>
+            <div class="col-md-6">
+                <img src="https://images.unsplash.com/photo-1556905055-8f358a7a47b2" class="img-fluid rounded" alt="Uniforms">
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<!-- Mission Vision Values -->
+<section class="bg-light section-padding">
+    <div class="container text-center">
+        <h2 class="fw-bold mb-5">Our Core Values</h2>
+        <div class="row">
+            <div class="col-md-4">
+                <div class="icon-box mb-3">🎯</div>
+                <h5 class="fw-bold">Our Mission</h5>
+                <p>To deliver premium uniforms that enhance confidence and professionalism.</p>
+            </div>
+            <div class="col-md-4">
+                <div class="icon-box mb-3">👁️</div>
+                <h5 class="fw-bold">Our Vision</h5>
+                <p>To become a leading uniform brand recognized for quality and innovation.</p>
+            </div>
+            <div class="col-md-4">
+                <div class="icon-box mb-3">⭐</div>
+                <h5 class="fw-bold">Our Values</h5>
+                <p>Integrity, quality craftsmanship, customer satisfaction, and sustainability.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+    
+
+        <div class="section">
+            <img src="./images/aboutpage1.jpeg" alt="Students wearing A-1 school uniforms">
+            <div>
+                <h2>Quality You Can Trust</h2>
+                <p>
+                    At A-1 Uniforms, we use premium fabrics designed to withstand daily wear while maintaining
+                    comfort throughout the school day. Our uniforms are crafted with attention to detail,
+                    ensuring long-lasting quality for students and peace of mind for parents.
+                </p>
+            </div>
+        </div>
+
+        <div class="section">
+            <img src="./images/aboutpage2.jpeg" alt="Students in modern school uniforms">
+            <div>
+                <h2>Designed for Comfort & Fit</h2>
+                <p>
+                    We understand that students need uniforms that allow them to move freely and feel comfortable.
+                    Our designs focus on proper fit, breathable materials, and practical styling suitable for
+                    everyday school activities.
+                </p>
+            </div>
+        </div>
+
+        <div class="section">
+            <img src="./images/threeaboutpage.jpeg" alt="Happy students wearing uniforms" style="height: 300px; width: 450px;">
+            <div>
+                <h2>Supporting School Identity</h2>
+                <p>
+                    A-1 Uniforms works closely with schools to create uniform solutions that reflect their values
+                    and identity. Our uniforms promote unity, equality, and a sense of belonging among students.
+                </p>
+            </div>
+        </div>
+    </div>
+
+   
+
+<!-- Team Section -->
+<section class="bg-light section-padding">
+    <div class="container text-center">
+        <h2 class="fw-bold mb-5">Meet Our Team</h2>
+        <div class="row">
+            <div class="col-md-4">
+                <img src="./meet our team/Umer.jpeg" class="rounded-circle mb-3" width="150" alt="Team">
+                <h5 class="fw-bold">Umer Kamran</h5>
+                <p>Founder & CEO</p>
+            </div>
+            <div class="col-md-4">
+                <img src="./meet our team/Moosa.jpeg" class="rounded-circle mb-3" width="150" alt="Team">
+                <h5 class="fw-bold">Moosa Khan</h5>
+                <p>Operations Manager</p>
+            </div>
+            <div class="col-md-4">
+                <img src="./meet our team/Hashim.jpeg" class="rounded-circle mb-3" width="150" alt="Team">
+                <h5 class="fw-bold">Syed M.Hashim</h5>
+                <p>Head of Production</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+      <footer class="footer">
+  <div class="footer-container">
+
+    <!-- About -->
+    <div class="footer-box">
+      <h3>About Us</h3>
+      <p>We provide high quality school uniforms including shirts, trousers, frocks, PT wear, belts, ties, logos and socks for top schools.</p>
+    </div>
+
+    <!-- Quick Links -->
+    <div class="footer-box">
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a href="./Index.html">Home</a></li>
+        <li><a href="./aboutus.html">About Us</a></li>
+        <li><a href="#">Schools</a></li>
+        <li><a href="./contact.html">Contact</a></li>
+      </ul>
+    </div>
+
+    <!-- Products -->
+    <div class="footer-box">
+      <h3>Products</h3>
+      <ul>
+        <li>Shirts</li>
+        <li>Skirts</li>
+        <li>Frocks</li>
+        <li>PT Uniform</li>
+        <li>Ties & Belts</li>
+      </ul>
+    </div>
+
+    <!-- Contact -->
+    <div class="footer-box">
+      <h3>Contact</h3>
+      <p>📍 Karachi, Pakistan</p>
+      <p>📞 +92 300 1234567</p>
+      <p>✉ info@a1uniforms.com</p>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2026 A-1 Uniforms | All Rights Reserved</p>
+  </div>
+</footer>
+
+<script>
+  const buyButtons = document.querySelectorAll(".buy-btn");
+  const cartItems = document.getElementById("cartItems");
+  const cartTotal = document.getElementById("cartTotal");
+
+  let total = 0;
+
+  buyButtons.forEach(button => {
+    button.addEventListener("click", function(e) {
+      e.preventDefault();
+
+      const name = this.getAttribute("data-name");
+      const price = parseInt(this.getAttribute("data-price"));
+
+      // Add to cart UI
+      const item = document.createElement("div");
+      item.classList.add("d-flex","justify-content-between","align-items-center","mb-3");
+
+      item.innerHTML = `
+        <div>
+          <h6 class="mb-0">${name}</h6>
+          <small>Rs. ${price}</small>
+        </div>
+        <button class="btn btn-sm btn-danger remove-btn">X</button>
+      `;
+
+      cartItems.appendChild(item);
+
+      // Update total
+      total += price;
+      cartTotal.innerText = total;
+
+      // Remove item
+      item.querySelector(".remove-btn").addEventListener("click", function() {
+        total -= price;
+        cartTotal.innerText = total;
+        item.remove();
+      });
+
+      // Open Cart Offcanvas Automatically
+      const cartCanvas = new bootstrap.Offcanvas(document.getElementById('cartCanvas'));
+      cartCanvas.show();
+    });
+  });
+</script>
+
+
+
+<script>
+  const searchBtn = document.getElementById("searchBtn");
+  const searchOverlay = document.getElementById("searchOverlay");
+  const closeSearch = document.getElementById("closeSearch");
+
+  searchBtn.addEventListener("click", () => {
+    searchOverlay.classList.add("active");
+  });
+
+  closeSearch.addEventListener("click", () => {
+    searchOverlay.classList.remove("active");
+  });
+
+  // Close when clicking outside
+  searchOverlay.addEventListener("click", (e) => {
+    if (e.target === searchOverlay) {
+      searchOverlay.classList.remove("active");
+    }
+  });
+</script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+</body>
+</html>
